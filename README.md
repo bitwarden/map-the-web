@@ -245,7 +245,7 @@ steps:
    support semantics.
 6. **Update the Map's own README** if the schema introduces or changes
    fields, key sets, categories, or other documented behavior.
-7. **Verify with `npm run check && npm run build`.** A green build emits
+7. **Verify with `pnpm run check && pnpm run build`.** A green build emits
    both `<name>.v<N>.json` and `<name>.v<N+1>.json` (with their schemas)
    and records `"deprecated": true` against the older entry in
    `dist/manifest.json`.

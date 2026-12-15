@@ -11,6 +11,7 @@
     "url": "https://github.com/bitwarden/map-the-web/issues"
   },
   "private": true,
+  "packageManager": "pnpm@12.21.0",
   "homepage": "https://bitwarden.com",
   "scripts": {
     "prepare": "husky",
@@ -20,7 +21,7 @@
     "lint:selectors": "node scripts/lint-selectors.mts",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-schemas.mts",
-    "check": "npm run prettier && npm run typecheck && npm run lint:md && npm run validate && npm run lint:selectors && npm test",
+    "check": "pnpm run prettier && pnpm run typecheck && pnpm run lint:md && pnpm run validate && pnpm run lint:selectors && pnpm test",
     "test": "node --test scripts/**/*.test.mts",
     "build": "rm -rf dist && node scripts/build.mts",
     "serve": "node scripts/serve.mts",
@@ -28,7 +29,7 @@
   },
   "engines": {
     "node": ">=22",
-    "npm": ">=11"
+    "pnpm": ">=12"
   },
   "lint-staged": {
     "*.{json,jsonc}": [
@@ -55,7 +56,9 @@
     "remark-cli": "12.0.1",
     "remark-gfm": "4.0.1",
     "remark-github-blockquote-alert": "2.1.0",
+    "remark-lint-emphasis-marker": "4.0.1",
     "remark-lint-no-trailing-spaces": "4.0.3",
+    "remark-lint-strong-marker": "4.0.1",
     "remark-preset-lint-consistent": "6.0.1",
     "remark-preset-lint-recommended": "7.0.1",
     "strip-json-comments": "5.0.3",
