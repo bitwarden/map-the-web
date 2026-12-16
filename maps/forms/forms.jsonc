@@ -183,7 +183,7 @@
         }
       }
     },
-    "bankofamerica.com": {
+    "secure.bankofamerica.com": {
       "forms": [
         {
           "category": "account-login",
