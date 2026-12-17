@@ -183,6 +183,21 @@
         }
       }
     },
+    "secure.bankofamerica.com": {
+      "forms": [
+        {
+          "category": "account-login",
+          "container": ["div#signin-form"],
+          "fields": {
+            "username": ["input#oid"],
+            "password": ["input#pass"]
+          },
+          "actions": {
+            "submit": ["button#secure-signin-submit"]
+          }
+        }
+      ]
+    },
     "bankofamerica.com": {
       "forms": [
         {
