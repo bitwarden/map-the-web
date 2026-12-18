@@ -216,6 +216,32 @@ guidance (e.g. how to choose selectors for the Forms Map) lives in each
 Map's own `README.md`. This section captures cross-Map authoring workflows
 that affect the project's build and release contract.
 
+### Development Setup
+
+This project uses [pnpm](https://pnpm.io), installed through
+[Corepack](https://github.com/nodejs/corepack). The exact pnpm version and its
+integrity hash are pinned in the `packageManager` field of `package.json`, and
+Corepack verifies the download against that hash. Don't install pnpm globally
+with `npm` or another installer.
+
+1. Install the Node.js version listed in `.nvmrc`. Node.js 22 ships with
+   Corepack; if your Node.js doesn't include it, install it with
+   `npm install -g corepack`.
+2. Enable Corepack and activate the pinned pnpm version:
+
+   ```shell
+   corepack enable
+   corepack prepare --activate
+   ```
+
+3. If you previously installed dependencies with `npm`, delete `node_modules`.
+4. Install dependencies and run the checks:
+
+   ```shell
+   pnpm install --frozen-lockfile
+   pnpm run check
+   ```
+
 ### Major Version Bumps
 
 When a Map's schema needs a breaking change (see [Schema Versions](#schema-versions)
