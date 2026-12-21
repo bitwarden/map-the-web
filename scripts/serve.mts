@@ -168,7 +168,7 @@ try {
 } catch {
   console.error(
     red(
-      `dist directory not found at ${DIST_DIRECTORY}. Run \`npm run build\` first.`,
+      `dist directory not found at ${DIST_DIRECTORY}. Run \`pnpm run build\` first.`,
     ),
   );
   process.exit(1);
